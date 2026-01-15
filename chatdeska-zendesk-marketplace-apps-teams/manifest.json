@@ -1,0 +1,18 @@
+{
+	"name": "Chatdesk Teams",
+	"author": {
+		"name": "Chatdesk",
+		"email": "info@chatdesk.com",
+		"url": "https://www.chatdesk.com"
+	},
+	"location": {
+		"support": {
+		},
+		"chat": {
+		}
+	},
+	"defaultLocale": "en",
+	"marketingOnly": true,
+	"private": false,
+	"gaID": "UA-76788111-5"
+}  
